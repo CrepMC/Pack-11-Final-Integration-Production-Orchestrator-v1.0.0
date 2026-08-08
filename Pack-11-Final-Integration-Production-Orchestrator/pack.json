@@ -1,0 +1,24 @@
+{
+  "pack_id": "PACK_11_FINAL_INTEGRATION_PRODUCTION_ORCHESTRATOR",
+  "name": "Final Integration & Production Orchestrator",
+  "version": "1.0.0",
+  "released_at": "2026-08-08",
+  "tools": [
+    "T01_ASSET_CLEANER",
+    "T02_PRODUCT_DNA",
+    "T03_CREATIVE_DIRECTOR",
+    "T04_CAMERA_DIRECTOR",
+    "T05_MOTION_DIRECTOR",
+    "T06_ENVIRONMENT_DIRECTOR",
+    "T07_CINEMATIC_DIRECTOR",
+    "T08_QA_VISION",
+    "T09_PROMPT_OPTIMIZER"
+  ],
+  "primary_artifacts": [
+    "ProjectRun",
+    "ArtifactRegistry",
+    "GenerationRun",
+    "ReleaseReport"
+  ],
+  "prompt_count": 3
+}

@@ -1,0 +1,99 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GenerationRun",
+  "type": "object",
+  "required": [
+    "generation_id",
+    "project_id",
+    "schema_version",
+    "status",
+    "optimizer_artifact_ref",
+    "final_prompt_hash",
+    "source_artifact_refs",
+    "requested_output",
+    "runtime_profile",
+    "created_at"
+  ],
+  "properties": {
+    "generation_id": {
+      "type": "string"
+    },
+    "project_id": {
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "status": {
+      "enum": [
+        "PENDING",
+        "SUBMITTED",
+        "GENERATING",
+        "SUCCEEDED",
+        "FAILED",
+        "CANCELLED",
+        "SUPERSEDED"
+      ]
+    },
+    "optimizer_artifact_ref": {
+      "type": "string"
+    },
+    "final_prompt_hash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "source_artifact_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "requested_output": {
+      "type": "object",
+      "required": [
+        "aspect_ratio",
+        "duration_intent"
+      ],
+      "properties": {
+        "aspect_ratio": {
+          "type": "string"
+        },
+        "duration_intent": {
+          "type": "string"
+        },
+        "reference_asset_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "runtime_profile": {
+      "type": "string"
+    },
+    "output_video_ref": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "failure_code": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "completed_at": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ReleaseReport",
+  "type": "object",
+  "required": [
+    "release_id",
+    "project_id",
+    "generation_run_ref",
+    "qa_report_ref",
+    "release_status",
+    "checks",
+    "source_refs",
+    "created_at"
+  ],
+  "properties": {
+    "release_id": {
+      "type": "string"
+    },
+    "project_id": {
+      "type": "string"
+    },
+    "generation_run_ref": {
+      "type": "string"
+    },
+    "qa_report_ref": {
+      "type": "string"
+    },
+    "release_status": {
+      "enum": [
+        "READY",
+        "BLOCKED",
+        "RELEASED"
+      ]
+    },
+    "checks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "check_id",
+          "status",
+          "description"
+        ],
+        "properties": {
+          "check_id": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "PASS",
+              "FAIL",
+              "REVIEW"
+            ]
+          },
+          "description": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "source_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "created_at": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

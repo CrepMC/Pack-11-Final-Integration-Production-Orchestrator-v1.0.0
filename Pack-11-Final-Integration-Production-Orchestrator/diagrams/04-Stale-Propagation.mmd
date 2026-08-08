@@ -1,0 +1,9 @@
+flowchart TD
+ C[CameraPlan Revision] --> M[MotionPlan STALE]
+ C --> E[Environment Compatibility STALE]
+ C --> N[Cinematic Feasibility STALE]
+ M --> E
+ M --> N
+ E --> N
+ N --> Q[QA Expectations STALE]
+ Q --> O[Optimizer STALE]

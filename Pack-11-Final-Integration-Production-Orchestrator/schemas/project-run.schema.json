@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ProjectRun",
+  "type": "object",
+  "required": [
+    "project_id",
+    "schema_version",
+    "status",
+    "current_stage",
+    "artifact_registry_ref",
+    "generation_runs",
+    "created_at",
+    "updated_at"
+  ],
+  "properties": {
+    "project_id": {
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "status": {
+      "enum": [
+        "DRAFT",
+        "IN_PROGRESS",
+        "BLOCKED",
+        "READY_FOR_GENERATION",
+        "QA_REVIEW",
+        "REPAIR_REQUIRED",
+        "PASSED",
+        "RELEASED",
+        "ARCHIVED"
+      ]
+    },
+    "current_stage": {
+      "enum": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "GENERATION",
+        "T08",
+        "T09",
+        "RELEASE"
+      ]
+    },
+    "artifact_registry_ref": {
+      "type": "string"
+    },
+    "generation_runs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "active_generation_run": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "release_candidate_generation": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "updated_at": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

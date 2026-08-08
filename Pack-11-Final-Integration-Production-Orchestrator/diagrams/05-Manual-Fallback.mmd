@@ -1,0 +1,6 @@
+flowchart LR
+ S[Source Tool] --> X[Export JSON + Manifest + Hash]
+ X --> U[User Transfers Bundle]
+ U --> V[Target Validates]
+ V -->|Pass| T[Import Artifact]
+ V -->|Fail| B[Block]

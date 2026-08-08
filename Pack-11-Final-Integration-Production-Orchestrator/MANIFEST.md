@@ -1,0 +1,96 @@
+# MANIFEST
+
+Pack: `Pack-11-Final-Integration-Production-Orchestrator`
+Version: `1.0.0`
+
+Total files excluding manifest: 87
+
+## File hashes
+
+- `CHANGELOG.md` — 370 bytes — `1ff540cad01ba114924e94d0bff1b96716f9e571352686b1b2493f04573bc033`
+- `LICENSE.md` — 100 bytes — `3220c87d4bf3a47e3874069c906784320d8fd8e6fed074a91eac56f24b58a686`
+- `README.md` — 2387 bytes — `07a4945d7e7eb00a474b31684a8b04c37e1a721c7310a18a34f4308b711ccfd4`
+- `VALIDATION-REPORT.md` — 1512 bytes — `5a94eacb5161d89bcc6c9ff7fb41da2b2eab2e2cb0f80fc42cd15eacf2a08938`
+- `checklists/01-Integration-Build-Checklist.md` — 254 bytes — `a41d0a277e74046c0c744c26a62aa41bd12b606b7a8c4b11e2a6b9dc7e39b9e0`
+- `checklists/02-Generation-Checklist.md` — 237 bytes — `eccf78e890bed936ff74b4a9931ab36fdbf7b579f2c581cada5688965e6b4433`
+- `checklists/03-Release-Checklist.md` — 256 bytes — `cadc0cddb4d36b4033ce90ecc45f45f09c6e9b020ce8f2816fdfb8cbfb3fbf39`
+- `checklists/04-Manual-Fallback-Checklist.md` — 237 bytes — `c886ec489652fd2824d9516873f0924994605b300ce5b8c40b3afb5dc9bc5ba2`
+- `checklists/05-Production-GoLive-Checklist.md` — 317 bytes — `8a1af15033874ed4923a617b4d57265cf4142377315e7c0372896b116bda3374`
+- `diagrams/01-End-to-End-Pipeline.mmd` — 369 bytes — `86a627b3f0d85cbdeca09bc7b5fed8d5917b67da0e7b15677e76f376c19d6ccf`
+- `diagrams/02-Artifact-Dependency.mmd` — 286 bytes — `805dbecc7334db70c7064011235ae8367af8bf1de32d711ad7a7e6d7a7816e85`
+- `diagrams/03-Closed-Loop.mmd` — 243 bytes — `71947edb3b2666a3f3738603e088e627c5bfadcb78d55e65252c25d8cc2e54d7`
+- `diagrams/04-Stale-Propagation.mmd` — 226 bytes — `197c73a378824a1a1dfff4aebdb42781ea52d700ac18e72a2d639d045e7490ba`
+- `diagrams/05-Manual-Fallback.mmd` — 179 bytes — `bb501b7c7d64d566fc9508464e2a19c8667e2b8e7a573d6107d8ac078afaf7e6`
+- `diagrams/README.md` — 29 bytes — `4df4dda6c027433f3add40dccfe99f805fe1aeac7fb193b49ddc08fc0951f7a3`
+- `docs/01-System-Integration-Overview.md` — 338 bytes — `ea40803269fe399a631fb26c2986d822ef26ec7f79c8c16ec95c0fe652bda8fc`
+- `docs/02-Tool-Responsibility-Matrix.md` — 484 bytes — `f53b2a6ff3e7afaf403416dc5905cb24d81691616736208205bb2d2be370b31f`
+- `docs/03-Artifact-Registry.md` — 259 bytes — `71b74ee852c079e1b6b8312a98f526c7c9d2da83572c0b6c2f7c58a0ce04b5cc`
+- `docs/04-Project-State-and-Stages.md` — 288 bytes — `166a9bf82a1a35d7ebbfac473f95e97b8a0e6de80a10917b796ac060d6be273e`
+- `docs/05-Stale-Propagation.md` — 515 bytes — `3bb3a98a62ee62ebb6c8076528fdf884e142225a97de3a21146d843cd0fa888b`
+- `docs/06-Handoff-Validation.md` — 257 bytes — `67216efe95a91d56ef49eff926e0378e1df9962f4c5efb4ba78b82d18d7111ef`
+- `docs/07-Manual-Transfer-Fallback.md` — 331 bytes — `36d6385a30a4b59ace3a3b4e297ebba9f134442e6382aad45bbef33deaa8ba8d`
+- `docs/08-App-Shell-and-Routing.md` — 305 bytes — `984539401d4bec472e4b0f18c2e48687ddc46e0065ae31a4ef1d02dc5c8f2724`
+- `docs/09-Generation-Orchestration.md` — 323 bytes — `404ad15cb8d64c6de34c2cbcefc22b01206391e1a921f0eed0b558344b1626bc`
+- `docs/10-Generation-Traceability.md` — 261 bytes — `5ba1e17007eb1bdb1ae52765befd208aaf051708d66839a5d06ab767d54e1c48`
+- `docs/11-QA-Repair-Closed-Loop.md` — 257 bytes — `f0b0921e6e3df0f592eb6564f706879427f564f922b8bebcbec559aa3b2a964a`
+- `docs/12-Release-Candidate-Policy.md` — 224 bytes — `1f7fb349a92ef2967f31582d37fca4fb9c84314b024487396bf79422d78b8937`
+- `docs/13-Aspect-Ratio-End-to-End.md` — 290 bytes — `af792aa27fac7b8ee92b6c205038656f5d5f416946b9533c7af4f79c5b091bc3`
+- `docs/14-Prompt-Length-End-to-End.md` — 275 bytes — `5feba9eac17e1cfd2846e3c5ee2403c3d276450504c01d62c953e161e579cf81`
+- `docs/15-Error-Taxonomy.md` — 255 bytes — `6fcec6537863313d3a89df49e58ea55aac56cd8360556220b0e953a16b53b8af`
+- `docs/16-Retry-and-Recovery.md` — 317 bytes — `21ac5e089ae506fa5164dc910ef358ae2e1abc9f647bf0f698030493638db3c5`
+- `docs/17-Versioning-and-Compatibility.md` — 238 bytes — `3472f61ce4495d24c1fa4d3152f8750deed22afed1e202d4601a6cea4a96e981`
+- `docs/18-Security-and-Prompt-Injection.md` — 245 bytes — `26c84974b2aecf6728b6e84d8de251b0be03334fe916cf15d6098120f98e5569`
+- `docs/19-Observability.md` — 256 bytes — `2bad327a691535320b803e7f884f1f54c12ed8de72e4da04fa9d768d60b9a7b0`
+- `docs/20-Production-Release-Gates.md` — 364 bytes — `8729304c1f411b4365014de33e819d8d14df54b747db7ae09546362155b866d9`
+- `docs/21-Rollback-and-Archive.md` — 269 bytes — `90925442b1f983e864829f24244de5393730a19e26868fbf8855e98e6a981664`
+- `docs/22-Production-UX.md` — 201 bytes — `cc5ffa9f3ce2098e4b5eb92a8c4982eebef35a9057d12332f869341949cacec9`
+- `docs/23-Performance-and-Caching.md` — 268 bytes — `534291e62a24fca77a7e4f28b0912c572ccdc8893c595868cf47e021cc32feb0`
+- `docs/24-Deployment-Configuration.md` — 283 bytes — `d43655c899430de1cac0a74a56d306cbdbc8b390b35dae2200c91e041f8efb63`
+- `docs/25-Definition-of-Production-Ready.md` — 284 bytes — `8ba62920358d548904bf6e5157179d673d5a1ec213a31541f568ee51504b0fcd`
+- `examples/01-Happy-Path.md` — 150 bytes — `e5c6e95dceb51087cd624ffe46076ccae0658382aca18f3c65432dd520bdcde5`
+- `examples/02-QA-Fail-Repair-Loop.md` — 264 bytes — `d59df1aaedcd7ea57ddf994e6628231ec3690999c7e3da167baf543c7df20b82`
+- `examples/03-Upstream-Revision-Stale.md` — 237 bytes — `013865c9fd0d628523e1d0912989b10cc5ee4ded2e505fb2f622c7b252e33a6e`
+- `examples/04-Manual-Handoff.md` — 196 bytes — `4826fa38d68c5dfd2939e597ae00bf4300928b2ef9d75c5da9c4905935edec4d`
+- `examples/05-16x9-Incident.md` — 260 bytes — `ba4f2948649bab69c27e5622148d411fdd7e318af5f98c92c1a734417f894934`
+- `examples/06-Prompt-Overflow-Incident.md` — 199 bytes — `b07ea020599ecfd9ac41c558db7ab2d6c865b183b6e7549c90ac12bf021b6a4e`
+- `examples/data/sample-artifact-registry.json` — 1185 bytes — `a94acf0f476e18c6127414a3375e95e8f1f4b51681a212208b493dd21053af6e`
+- `examples/data/sample-generation-run.json` — 806 bytes — `589eb47c53b9987956da9229368d125ea0753712e15d409c4f3655b45046548e`
+- `migration/Backward-Compatibility-Rules.md` — 220 bytes — `041357001594f3caab5456b959fe703ec44722c43769744809b1b7293071e25b`
+- `migration/Migration-Registry.example.json` — 326 bytes — `e761f48d5f702b0d1152bf23a3d031f12d533b4112548922457fbda6e2eaefe9`
+- `migration/Schema-Migration-Guide.md` — 308 bytes — `6de5232fe696b7ed35b4279def31d5785170118eaff25728a57e5fc4af5fe8fd`
+- `operations/Incident-Triage.md` — 361 bytes — `0225182cc80b0c416e1a621a0afbd08f05228d24e14d54aa12d89dda95f3c943`
+- `operations/Monitoring-Signals.md` — 281 bytes — `9e0714ce0588cb4e82256b5a31e41eba0854710b6ec0ae09513e8c1c5db844f5`
+- `operations/Runbook.md` — 540 bytes — `1c4ddd10008b2c0b1db8c5a094ca342b4dd33185d0d267059882b4fad7ed9c85`
+- `pack.json` — 572 bytes — `4891598cd2e41e27e022955320a2825b35d19283bd270debee36d257e6bab35f`
+- `prompts/Prompt-01-Shared-Foundation-Artifact-Registry-App-Shell-and-Handoffs.md` — 9295 bytes — `a9803414a1efb1215e3715f8609143901819bc153d2528f00c7560d0283e3fee`
+- `prompts/Prompt-02-Orchestrator-Generation-QA-Repair-Loop-and-Recovery.md` — 10859 bytes — `6b46bdf248a41c00b3d1f878209419b291d70d700cba4596205a3da3bfde726b`
+- `prompts/Prompt-03-Production-Hardening-Migration-Release-and-Operations.md` — 12425 bytes — `56c762fd27eef3ed414c93a1535e46dc249ced9efd4a8d5477c1711852cd7380`
+- `protocol/01-End-to-End-Handoff-Protocol.md` — 271 bytes — `fc399ffe2164dc4a440be72d113c09863e6b7a78c419d911e7517fbeb70bb1e1`
+- `protocol/02-Stale-Propagation-Protocol.md` — 223 bytes — `6f775789f50b0f7787a3359148a7f7b76f41d6702dce9ead91eba8c8b2299927`
+- `protocol/03-Generation-Protocol.md` — 218 bytes — `ca28a4623b8d56369d934961f3b14e20394026504d67294c6e522efa5b31ad84`
+- `protocol/04-QA-Repair-Loop-Protocol.md` — 176 bytes — `769a5d7cb90159eab935d9bfc57d69a2f7f6a722878fd98b2a669e23954a0df2`
+- `protocol/05-Manual-Import-Export-Protocol.md` — 198 bytes — `89bff4cf3435a3a24cf1f996b340b9c847caa7a20df3a0a82bed8a59c2803b8b`
+- `protocol/06-Release-Protocol.md` — 179 bytes — `ef4cf21d13b2e9ebc3c0776a0cc2f01202dc0c365650e4bdb46224390a069466`
+- `protocol/07-Capability-Discovery-Protocol.md` — 200 bytes — `136b20d37c518781926bb550de1f1ada9be6e225a82582065abe3e11dcc5041d`
+- `protocol/08-Error-Recovery-Protocol.md` — 223 bytes — `f268971ad52cfdb3b8abe353cfc6cef45f5e233b3311988a8a623fa4bab85c05`
+- `protocol/09-Version-Migration-Protocol.md` — 177 bytes — `94239d0e8625ea476389932fd593bac0947969f2fe2e2325140793202cdf35e4`
+- `protocol/10-Release-Rollback-Protocol.md` — 172 bytes — `39c92755eee1d139861769d9a7d9fd4119401c0e0dd3a087e7953b89e9fe2638`
+- `release/Production-Readiness-Scorecard.md` — 266 bytes — `78a29a0cdd1ca0de10d18d49721834f7b02f2136a8d1627297119db67c7c40c3`
+- `release/Release-Gates.md` — 257 bytes — `190eab72574b3669276c18864133b2db1d14aca7f02b07a811c07de159f4adeb`
+- `release/Release-Notes-Template.md` — 199 bytes — `db7ece90c781a684d0d54299acd34b6059c991030878ac599d52092a16e57050`
+- `schemas/artifact-registry.schema.json` — 1677 bytes — `4874c127d25be3972a1269974dcd1e3b6e2ea5d8dcb30824665c704b15a55890`
+- `schemas/generation-run.schema.json` — 1855 bytes — `3e3587826e74c3146e054a48e8b1805ac86edd002fb4488d6c3d9d60c379ee3d`
+- `schemas/generic-handoff.schema.json` — 1095 bytes — `bd3197f01589c37b683d66e47569c94afecd16c1036f765afcd5216c052670a6`
+- `schemas/manual-transfer-bundle.schema.json` — 1072 bytes — `23a9c60c492d82d50fceccbb31f30336ad9af86b1176bdc0cd9275b775714417`
+- `schemas/project-run.schema.json` — 1386 bytes — `6167373912796790d06e33c914aff730ccb3334e0b4a8773bca442fec6ff107d`
+- `schemas/release-report.schema.json` — 1356 bytes — `7a5b72cdd10009633ea61bb6c9db1cfe354043cb36c13bdfbb6dde3211884ea9`
+- `templates/Generation-Run-Review.md` — 142 bytes — `53ff4e6069208f1d0c2e2c4edd9650e03ae44e5d9df9d53188eab1b1f27d1723`
+- `templates/Incident-Template.md` — 139 bytes — `aa1de46a92629506f4c87a08f636a3259fe3c940fdefd8eda91af2a289991a09`
+- `templates/Project-Run-Review.md` — 166 bytes — `81f34edb809b1066c3780717174e1bc35b9a9907ad00b907cd8835f32b0a2ba1`
+- `templates/Release-Report-Template.md` — 168 bytes — `6abe5c805e3065abfa0ae2e6ec66f8c9dee87e53c5d101bd313a00d0a2b1b900`
+- `tests/ACCEPTANCE-TESTS.md` — 706 bytes — `adafa39a836d3a001e689a4a3ca8e595b173d7fc907aa51a433c984e2e543d80`
+- `tests/ADVERSARIAL-TESTS.md` — 722 bytes — `207d3865f2ea71f33420145dd70878b7edd780831139b06fa9f29e1e9822047b`
+- `tests/CONTRACT-TESTS.md` — 271 bytes — `9aaf4426e0f5b20780e7bceec4fcf557a0a23578b24a3df1cf8d8968df5358fc`
+- `tests/E2E-TESTS.md` — 525 bytes — `054ac9c7c37e20076e1f05da9495543807ea8fb94637f0e4450c15bc46b09c33`
+- `tests/MANUAL-TEST-MATRIX.md` — 268 bytes — `043eaa49e8645fba0aa6ffd3045e197fb8f8b51fafaca62ab1dd0a6e01112412`
+- `tests/REGRESSION-TESTS.md` — 527 bytes — `68851489512ab90b24178e3fe27744e5a3a2f6fcb2f77f81721df6cab9be434d`

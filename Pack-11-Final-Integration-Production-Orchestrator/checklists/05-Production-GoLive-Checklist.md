@@ -1,0 +1,13 @@
+# Production Go-Live Checklist
+- [ ] Build/typecheck clean.
+- [ ] Unit tests.
+- [ ] Contract tests.
+- [ ] E2E tests.
+- [ ] 9:16 regression.
+- [ ] 4000-char regression.
+- [ ] QA false-PASS regression.
+- [ ] Stale propagation.
+- [ ] Manual transfer.
+- [ ] Migration test.
+- [ ] Incident runbook.
+- [ ] Rollback tested.

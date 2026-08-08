@@ -1,0 +1,8 @@
+flowchart LR
+ P[T09 FinalPrompt] --> G1[Generation N]
+ G1 --> Q[T08 QA]
+ Q -->|FAIL| F[Correction Targets + Passing Constraints]
+ F --> P2[T09 Minimal Delta]
+ P2 --> G2[Generation N+1]
+ G2 --> Q2[T08 New QA]
+ Q2 -->|PASS| R[Release Candidate]

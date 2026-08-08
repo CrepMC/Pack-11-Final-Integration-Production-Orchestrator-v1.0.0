@@ -1,0 +1,11 @@
+# Release Checklist
+- [ ] Generation succeeded.
+- [ ] QA PASS.
+- [ ] QA belongs to exact generation.
+- [ ] Product pass.
+- [ ] Camera pass.
+- [ ] Motion pass.
+- [ ] Environment pass.
+- [ ] Cinematic pass.
+- [ ] No stale source.
+- [ ] ReleaseReport locked.

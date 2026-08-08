@@ -1,0 +1,31 @@
+{
+  "generation_id": "gen_002",
+  "project_id": "fashion_ad_001",
+  "schema_version": "1.0.0",
+  "status": "SUCCEEDED",
+  "optimizer_artifact_ref": "opt_002",
+  "final_prompt_hash": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+  "source_artifact_refs": [
+    "pdna_001",
+    "creative_001",
+    "camera_001",
+    "motion_002",
+    "env_001",
+    "cine_001",
+    "qa_001",
+    "opt_002"
+  ],
+  "requested_output": {
+    "aspect_ratio": "9:16",
+    "duration_intent": "short-form fashion ad",
+    "reference_asset_refs": [
+      "product_ref_001",
+      "background_ref_001"
+    ]
+  },
+  "runtime_profile": "verified_current_runtime_profile",
+  "output_video_ref": "video_002",
+  "failure_code": null,
+  "created_at": "2026-08-08T09:00:00Z",
+  "completed_at": "2026-08-08T09:02:00Z"
+}
