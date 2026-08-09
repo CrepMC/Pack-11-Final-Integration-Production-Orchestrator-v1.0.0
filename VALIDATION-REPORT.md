@@ -9,17 +9,17 @@
 
 ## Prompt statistics
 
-### Prompt-01-Shared-Foundation-Artifact-Registry-App-Shell-and-Handoffs.md
+### [`Prompt-01-Shared-Foundation-Artifact-Registry-App-Shell-and-Handoffs.md`](./prompts/Prompt-01-Shared-Foundation-Artifact-Registry-App-Shell-and-Handoffs.md)
 - Words: 1,228
 - Characters: 9,267
 - SHA-256: `a9803414a1efb1215e3715f8609143901819bc153d2528f00c7560d0283e3fee`
 
-### Prompt-02-Orchestrator-Generation-QA-Repair-Loop-and-Recovery.md
+### [`Prompt-02-Orchestrator-Generation-QA-Repair-Loop-and-Recovery.md`](./prompts/Prompt-02-Orchestrator-Generation-QA-Repair-Loop-and-Recovery.md)
 - Words: 1,467
 - Characters: 10,801
 - SHA-256: `6b46bdf248a41c00b3d1f878209419b291d70d700cba4596205a3da3bfde726b`
 
-### Prompt-03-Production-Hardening-Migration-Release-and-Operations.md
+### [`Prompt-03-Production-Hardening-Migration-Release-and-Operations.md`](./prompts/Prompt-03-Production-Hardening-Migration-Release-and-Operations.md)
 - Words: 1,690
 - Characters: 12,389
 - SHA-256: `56c762fd27eef3ed414c93a1535e46dc249ced9efd4a8d5477c1711852cd7380`

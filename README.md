@@ -44,9 +44,9 @@ T01 Asset Cleaner
 
 ## 3 prompt Tool Maker
 
-1. `Prompt-01-Shared-Foundation-Artifact-Registry-App-Shell-and-Handoffs.md`
-2. `Prompt-02-Orchestrator-Generation-QA-Repair-Loop-and-Recovery.md`
-3. `Prompt-03-Production-Hardening-Migration-Release-and-Operations.md`
+1. [`Prompt-01-Shared-Foundation-Artifact-Registry-App-Shell-and-Handoffs.md`](./prompts/Prompt-01-Shared-Foundation-Artifact-Registry-App-Shell-and-Handoffs.md)
+2. [`Prompt-02-Orchestrator-Generation-QA-Repair-Loop-and-Recovery.md`](./prompts/Prompt-02-Orchestrator-Generation-QA-Repair-Loop-and-Recovery.md)
+3. [`Prompt-03-Production-Hardening-Migration-Release-and-Operations.md`](./prompts/Prompt-03-Production-Hardening-Migration-Release-and-Operations.md)
 
 ## Definition of Done
 
